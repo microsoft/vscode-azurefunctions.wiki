@@ -9,4 +9,4 @@ Besides, the following key-value pairs will be added to the Application Settings
 - HTTP_PLATFORM_DEBUG_PORT: `8898`
 
 ## Usage illustration
-![Remote Debug](https://raw.githubusercontent.com/Microsoft/vscode-azurefunctions/master/docs/resources/RemoteDebug.gif)
+![Remote Debug](https://raw.githubusercontent.com/Microsoft/vscode-azurefunctions/master/resources/RemoteDebug.gif)
