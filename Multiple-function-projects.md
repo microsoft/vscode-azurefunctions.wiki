@@ -45,6 +45,7 @@ Once you have your multi-root workspace, you need to configure your projects to 
     1. **Debug port**: If you are using a language that attaches to a debug port (as opposed to attaching to a process), change the port specified in your launch.json (The value doesn't really matter as long as it's different from the other project)
     1. **Func host port**: For all languages, add ` --port 7072` to the `func: host start` task in your tasks.json. You may also need to add this in your launch.json. (Again, the port doesn't matter as long as it's different than the default value `7071` used by your other project)
 1. In the debug window, you can now select to run a single project or both projects at the same time:
+    
     ![Screen Shot 2019-03-28 at 12 05 17 PM](https://user-images.githubusercontent.com/11282622/55185591-e6ecf300-5151-11e9-88d5-f73c6a51b9b5.png)
 
 
