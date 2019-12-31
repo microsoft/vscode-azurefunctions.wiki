@@ -1,4 +1,4 @@
-The default experience when creating a Function App in Azure will only prompt for site name and location. Otherwise, it will use these defaults:
+The default experience when creating a Function App in Azure will only prompt for site name, runtime (if there are multiple versions) and location. Otherwise, it will use these defaults:
 
 |Property|Default Value|
 |---|---|
