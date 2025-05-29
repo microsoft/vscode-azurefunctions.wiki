@@ -50,7 +50,7 @@ Once you have your multi-root workspace, you need to configure your projects to 
 
 
 Example commit per language:
-- [JavaScript](https://github.com/ejizba/FuncMultiRoot/commit/a4733fc727b6da03a6564a376878103d7d432b56)
-- [TypeScript](https://github.com/ejizba/FuncMultiRoot/commit/fd4e33a91b6631964807cb427c74ba5e54ed9124)
-- [C#](https://github.com/ejizba/FuncMultiRoot/commit/e4fb052f15a69ff8cc918e9a2d26c9ef37e6bbe7)
-- [Python](https://github.com/ejizba/FuncMultiRoot/commit/c0f514e0c25b24868dcc324aaa3c69da1cfa0b37)
+- [JavaScript](https://github.com/nturinski/FuncMultiRoot/tree/master/javascript)
+- [TypeScript](https://github.com/nturinski/FuncMultiRoot/tree/master/typescript)
+- [C#](https://github.com/nturinski/FuncMultiRoot/tree/master/csharp)
+- [Python](https://github.com/nturinski/FuncMultiRoot/tree/master/python)
